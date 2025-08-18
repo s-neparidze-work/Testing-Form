@@ -1,0 +1,45 @@
+
+.desk{
+    background-color: rgba(29, 108, 130, 0.289);
+    height: 100vh;
+    width: 100vw;
+    padding-top: 100px;
+
+}
+
+.form{
+
+    background-color: rgba(0, 91, 156, 0.528);
+    height: 300px;
+    width: 350px;
+    border-radius: 20px;
+    margin: 0 auto;
+
+    
+}
+
+.frm{
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.reg{
+text-align: center;
+color: white;
+padding: 20px;
+
+}
+
+.btn{
+cursor: pointer;
+}
+
+.btn:hover{
+    border-color: red ;
+    border-radius: 3px;
+    background-color: rgba(29, 108, 130, 0.289);
+    font-size: larger;
+    transition: 0.3s;
+    color: white;
+}
